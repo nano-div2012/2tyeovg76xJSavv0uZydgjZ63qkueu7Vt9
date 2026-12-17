@@ -1,0 +1,19 @@
+DHear — Hak Cipta Dilindungi
+=============================
+
+Copyright (c) 2026 Pemilik DHear. Seluruh hak dilindungi.
+
+Kode dalam paket ini (index.html, style.css, script.js, protect.js)
+tidak boleh disalin, didistribusikan ulang, dimodifikasi untuk
+disebarluaskan, atau dijual ulang tanpa izin tertulis dari pemiliknya.
+
+Catatan: file LICENSE ini adalah pernyataan hak cipta, bukan alat
+teknis. Ia memberi dasar hukum untuk menindak penyalinan (misalnya
+lewat DMCA takedown ke penyedia hosting peniru), tapi tidak mencegah
+secara teknis seseorang menyalin file ini — lihat README.txt untuk
+penjelasan kenapa itu memang tidak mungkin dicegah 100% untuk aplikasi
+yang berjalan di browser.
+
+Ganti "Pemilik DHear" di atas, di protect.js, style.css, dan script.js
+dengan nama/brand kamu yang sebenarnya supaya pernyataan ini berlaku
+atas namamu.
